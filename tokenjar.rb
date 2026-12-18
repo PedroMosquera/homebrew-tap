@@ -1,8 +1,8 @@
 class Tokenjar < Formula
   desc "Menu bar app showing how much of each AI plan's usage limit is left"
   homepage "https://github.com/PedroMosquera/tokenjar"
-  url "https://github.com/PedroMosquera/tokenjar/archive/refs/tags/v0.5.1.tar.gz"
-  sha256 "a485b6ff6b078f9f5327698b7c4385c1a8da8de25782a7060507c9b6ee63dd6b"
+  url "https://github.com/PedroMosquera/tokenjar/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "efe7719ed5254acdeb286be37d183962c679fd28bd481ffef284c43543c898e2"
   license "MIT"
 
   # Swift 6.2 ships with Command Line Tools 26, which need macOS 15.6 or later.
