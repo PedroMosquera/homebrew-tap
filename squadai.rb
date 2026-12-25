@@ -5,21 +5,21 @@
 class Squadai < Formula
   desc "CLI tool that standardizes AI coding agent environments across a team"
   homepage "https://github.com/PedroMosquera/squadai"
-  version "0.10.0"
+  version "0.11.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/PedroMosquera/squadai/releases/download/v0.10.0/squadai_0.10.0_darwin_amd64.tar.gz"
-      sha256 "33f1c2533c52ac6bc76cd1988ef138453bc552ed17804779051166baaa7b5781"
+      url "https://github.com/PedroMosquera/squadai/releases/download/v0.11.0/squadai_0.11.0_darwin_amd64.tar.gz"
+      sha256 "41c00b9d7f9473d949cfda3213e28cb12bb22f7ab1a3c1dd4c5a7dfea66f703c"
 
       define_method(:install) do
         bin.install "squadai"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/PedroMosquera/squadai/releases/download/v0.10.0/squadai_0.10.0_darwin_arm64.tar.gz"
-      sha256 "5aac9d1b6f6594cba2265cb94ba8f4fc553804b799b7be816b9c1d9e2c1a50f6"
+      url "https://github.com/PedroMosquera/squadai/releases/download/v0.11.0/squadai_0.11.0_darwin_arm64.tar.gz"
+      sha256 "c86bf21524ea62c2c0e79d7147fd2544d7c6547f45e2c5890754cff53fea731f"
 
       define_method(:install) do
         bin.install "squadai"
@@ -29,15 +29,15 @@ class Squadai < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/PedroMosquera/squadai/releases/download/v0.10.0/squadai_0.10.0_linux_amd64.tar.gz"
-      sha256 "0697aeb41b5a260a5b2e601956dee633f04c62e895719d11102a5887051b18e3"
+      url "https://github.com/PedroMosquera/squadai/releases/download/v0.11.0/squadai_0.11.0_linux_amd64.tar.gz"
+      sha256 "3d14dc3aa6600c7038caaf352c938c63394d188e9be7b7dc01a209cee2bcabb9"
       define_method(:install) do
         bin.install "squadai"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/PedroMosquera/squadai/releases/download/v0.10.0/squadai_0.10.0_linux_arm64.tar.gz"
-      sha256 "6fb6a7674d26c8e605cb55e2cc4cd65ea97cdfba89b3104b11e97dbc5939e29b"
+      url "https://github.com/PedroMosquera/squadai/releases/download/v0.11.0/squadai_0.11.0_linux_arm64.tar.gz"
+      sha256 "f10eebbe729bd3dc080771bf0bb22a4cb23b94ce9bcb45a9bd495fa08882773b"
       define_method(:install) do
         bin.install "squadai"
       end
